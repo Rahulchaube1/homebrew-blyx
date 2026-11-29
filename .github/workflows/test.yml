@@ -13,6 +13,11 @@ jobs:
     runs-on: ${{ matrix.os }}
     steps:
       - uses: Homebrew/actions/setup-homebrew@main
+      - name: Build a program with the self-hosted Blyx compiler
+        if: runner.os == 'Linux'
+        run: |
+          brew install --formula rahulchaube1/blyx/blyx-direct
+          brew test rahulchaube1/blyx/blyx-direct
       - run: brew install --formula rahulchaube1/blyx/blyx
       - run: brew test rahulchaube1/blyx/blyx
       - run: brew install --formula rahulchaube1/blyx/modelgate

@@ -1,5 +1,20 @@
 # Homebrew tap for Blyx
 
+## Build with Blyx Direct on Linux x86-64
+
+The self-hosted compiler builds native executables from Blyx source. The formula installs the `blyxc-direct` command and a copy of the compiler's own Blyx source.
+
+```sh
+brew install rahulchaube1/blyx/blyx-direct
+printf 'fn main() { println!(6 * 7); }\n' > answer.blyx
+blyxc-direct build answer.blyx -o answer
+./answer
+```
+
+The program prints `42`. The `share/blyx-direct` directory under `brew --prefix blyx-direct` contains `compiler.blyx` and runnable examples. Run `brew test rahulchaube1/blyx/blyx-direct` to rebuild the compiler and check the result. [Blyx Direct downloads](https://www.blyx-lang.space/download#direct)
+
+## Install the interpreter and numerical tools
+
 Install the Blyx command-line compiler on Apple Silicon macOS or x86-64 Linux.
 
 ```sh
