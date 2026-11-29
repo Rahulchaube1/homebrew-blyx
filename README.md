@@ -1,5 +1,8 @@
 # Homebrew tap for Blyx
 
+<!-- blyx-repository-traffic -->
+[![GitHub views, clones, stars and forks for homebrew-blyx](https://raw.githubusercontent.com/Rahulchaube1/blyxxxx/refs/heads/codex/github-traffic/cards/homebrew-blyx.svg)](https://github.com/Rahulchaube1/blyxxxx/blob/codex/github-traffic/README.md#homebrew-blyx)
+
 ## Build with Blyx Direct on Linux x86-64
 
 The self-hosted compiler builds native executables from Blyx source. The formula installs the `blyxc-direct` command and a copy of the compiler's own Blyx source.
