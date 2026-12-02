@@ -66,7 +66,7 @@ The default network trains directly on two-feature binary data. [BlyxTorch train
 
 ## Install the framework and library sources
 
-The collection includes 65 frameworks and 107 libraries. Each project has a runnable example, its expected output, and a vendor directory you can copy into your own program. Install Rust and a host linker to compile the examples with Blyx.
+The collection includes 215 frameworks and 107 libraries. Each project has a runnable example, its expected output, and a vendor directory you can copy into your own program. Each framework also includes an installation check. Use the Blyx 0.2.3 toolchain, Rust and a host linker to compile the examples.
 
 ```sh
 brew install rahulchaube1/blyx/blyx-packages

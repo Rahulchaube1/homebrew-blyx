@@ -47,3 +47,5 @@ jobs:
           project="$(brew --prefix rahulchaube1/blyx/blyx-packages)/share/blyx/moments"
           blyxc native-run "$project/main.blyx" > "$RUNNER_TEMP/blyx-moments.txt"
           diff -u "$project/expected.txt" "$RUNNER_TEMP/blyx-moments.txt"
+          verifier="$(brew --prefix rahulchaube1/blyx/blyx-packages)/share/blyx/accessible_images/vendor/accessible_images/verify_install.blyx"
+          test "$(blyxc native-run "$verifier")" = 'accessible_images: installation checks passed'
