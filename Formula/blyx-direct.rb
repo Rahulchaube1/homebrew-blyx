@@ -3,9 +3,9 @@ require "fileutils"
 class BlyxDirect < Formula
   desc "Self-hosted Blyx compiler for x86-64 Linux"
   homepage "https://www.blyx-lang.space/download#direct"
-  url "https://github.com/Rahulchaube1/blyxxxx/releases/download/direct-v0.2.0/blyxc-direct-linux-x86_64.tar.gz"
-  version "0.2.0"
-  sha256 "4a89f10fdce9b3ce6f981fea9fe810b23e55a1f5264537ab82a25c39ad25567d"
+  url "https://github.com/Rahulchaube1/blyx-direct/releases/download/v0.3.0/blyxc-direct-linux-x86_64.tar.gz"
+  version "0.3.0"
+  sha256 "7c1e4cd3ea9fc759b7292105f47094b7d6ea3fa1d271224af09ab6339560f8a5"
   license any_of: ["MIT", "Apache-2.0"]
 
   depends_on arch: :x86_64
@@ -23,5 +23,8 @@ class BlyxDirect < Formula
     project = pkgshare/"examples/reading-labels"
     system testpath/"rebuilt", "build", project/"main.blyx", project/"labels.blyx", "-o", testpath/"readings"
     assert_equal ["Log the reading", "Review the change"], shell_output(testpath/"readings").lines.map(&:chomp)
+    system testpath/"rebuilt", "build", pkgshare/"examples/packed-reading.blyx", "-o", testpath/"packed"
+    assert_equal ["ready: true", "channel: 10", "reading: 300", "ready after toggle: false"],
+                 shell_output(testpath/"packed").lines.map(&:chomp)
   end
 end
