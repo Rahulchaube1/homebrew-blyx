@@ -1,19 +1,19 @@
 class Linearfit < Formula
   desc "Fit linear, ridge and factored bilinear regressions in Blyx"
   homepage "https://github.com/Rahulchaube1/blyx-linearfit"
-  version "0.2.0"
+  version "0.2.2"
   license any_of: ["MIT", "Apache-2.0"]
 
   on_macos do
     depends_on arch: :arm64
-    url "https://github.com/Rahulchaube1/blyx-linearfit/releases/download/v0.2.0/linearfit-macos-arm64.tar.gz"
-    sha256 "9edf6379f0d270b1f70bbfa86dabec484548ca4e99c77a0092fe1f8e9947bb97"
+    url "https://github.com/Rahulchaube1/blyx-linearfit/releases/download/v0.2.2/linearfit-macos-arm64.tar.gz"
+    sha256 "cba2f54554933a63c889d6ea3b5c851aea3091a1ac4f26b83afdb794683dccf9"
   end
 
   on_linux do
     depends_on arch: :x86_64
-    url "https://github.com/Rahulchaube1/blyx-linearfit/releases/download/v0.2.0/linearfit-linux-x64.tar.gz"
-    sha256 "9da01200563652930f5a8265a50090e03274539aeeb981ec45e7a74169928ac7"
+    url "https://github.com/Rahulchaube1/blyx-linearfit/releases/download/v0.2.2/linearfit-linux-x64.tar.gz"
+    sha256 "00ef2bedd1396436c6ba677d89e5d1d8cba988bfad6fb187541f3d90be36fae8"
   end
 
   def install
