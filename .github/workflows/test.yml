@@ -28,6 +28,10 @@ jobs:
       - run: brew test rahulchaube1/blyx/residualwatch
       - run: brew install --formula rahulchaube1/blyx/blyxtorch
       - run: brew test rahulchaube1/blyx/blyxtorch
+      - name: Install Flightdeck and export a two-shape AdamW graph
+        run: |
+          brew install --formula rahulchaube1/blyx/flightdeck
+          brew test rahulchaube1/blyx/flightdeck
       - name: Check sharded training commands
         run: |
           for framework in albatross kinglet chaffinch; do

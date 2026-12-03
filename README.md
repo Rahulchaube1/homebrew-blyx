@@ -64,6 +64,18 @@ blyxtorch emit 2,8,3 softmax relu > classifier.blyx
 
 The default network trains directly on two-feature binary data. [BlyxTorch training guide](https://doc.blyx-lang.space/guide/blyxtorch)
 
+## Export tensor workflows with Flightdeck
+
+Install Flightdeck on Apple Silicon macOS or x86-64 Linux. List the 50 workflows, then export an AdamW training step for two tensor shapes.
+
+```sh
+brew install rahulchaube1/blyx/flightdeck
+flightdeck list
+flightdeck bundle adamw-step 2x3 1x4 > adamw.mlir
+```
+
+The module exposes `@main_2x3` and `@main_1x4`. To export a single shape with the entry point `@main`, use `flightdeck adamw-step 2 3`. [Flightdeck workflows and IREE execution guide](https://github.com/Rahulchaube1/blyx-flightdeck#run-a-workflow)
+
 ## Install the framework and library sources
 
 The collection includes 215 frameworks and 209 libraries. Each project has a runnable example, its expected output and a vendor directory you can copy into your own program. Each framework includes an installation check and a batch example. Use the Blyx 0.2.3 numerical toolchain, Rust and a host linker to compile the examples.
