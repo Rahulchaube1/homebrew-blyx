@@ -49,3 +49,9 @@ jobs:
           diff -u "$project/expected.txt" "$RUNNER_TEMP/blyx-moments.txt"
           verifier="$(brew --prefix rahulchaube1/blyx/blyx-packages)/share/blyx/accessible_images/vendor/accessible_images/verify_install.blyx"
           test "$(blyxc native-run "$verifier")" = 'accessible_images: installation checks passed'
+          projects="$(brew --prefix rahulchaube1/blyx/blyx-packages)/share/blyx"
+          blyxc native-run "$projects/absolute_error_mean/main.blyx" > "$RUNNER_TEMP/absolute-error.txt"
+          diff -u "$projects/absolute_error_mean/expected.txt" "$RUNNER_TEMP/absolute-error.txt"
+          batch="$projects/accessible_images/vendor/accessible_images/batch_example"
+          blyxc native-run "$batch.blyx" > "$RUNNER_TEMP/batch.txt"
+          diff -u "$batch.expected.txt" "$RUNNER_TEMP/batch.txt"
