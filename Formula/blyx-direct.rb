@@ -3,9 +3,9 @@ require "fileutils"
 class BlyxDirect < Formula
   desc "Self-hosted Blyx compiler for x86-64 Linux"
   homepage "https://www.blyx-lang.space/download#direct"
-  url "https://github.com/Rahulchaube1/blyx-direct/releases/download/v0.3.0/blyxc-direct-linux-x86_64.tar.gz"
-  version "0.3.0"
-  sha256 "7c1e4cd3ea9fc759b7292105f47094b7d6ea3fa1d271224af09ab6339560f8a5"
+  url "https://github.com/Rahulchaube1/blyx-direct/releases/download/v0.4.0/blyxc-direct-linux-x86_64.tar.gz"
+  version "0.4.0"
+  sha256 "5a7eb602e8ebc905d396947978656d160a04869797d7fa9cafd54047ec67e069"
   license any_of: ["MIT", "Apache-2.0"]
 
   depends_on arch: :x86_64
@@ -26,5 +26,7 @@ class BlyxDirect < Formula
     system testpath/"rebuilt", "build", pkgshare/"examples/packed-reading.blyx", "-o", testpath/"packed"
     assert_equal ["ready: true", "channel: 10", "reading: 300", "ready after toggle: false"],
                  shell_output(testpath/"packed").lines.map(&:chomp)
+    system testpath/"rebuilt", "build", pkgshare/"examples/status-policy.blyx", "-o", testpath/"policy"
+    assert_equal ["accept", "retry", "investigate", "retry budget exhausted"], shell_output(testpath/"policy").lines.map(&:chomp)
   end
 end
