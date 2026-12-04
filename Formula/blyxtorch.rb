@@ -3,19 +3,19 @@ require "json"
 class Blyxtorch < Formula
   desc "Train neural networks and differentiate quantum circuits in Blyx"
   homepage "https://github.com/Rahulchaube1/blyxtorch"
-  version "0.6.0"
+  version "0.7.0"
   license any_of: ["MIT", "Apache-2.0"]
 
   on_macos do
     depends_on arch: :arm64
-    url "https://github.com/Rahulchaube1/blyxtorch/releases/download/v0.6.0/blyxtorch-macos-arm64.tar.gz"
-    sha256 "3fcdfa65d9ca8ce071cbe02fe38e2286107170e257de8439fd190586457bffa7"
+    url "https://github.com/Rahulchaube1/blyxtorch/releases/download/v0.7.0/blyxtorch-macos-arm64.tar.gz"
+    sha256 "cd32ae1fc374e24066e063c1daf6e8384aaffbd199a21d8fa30ba4c8a79a7e4f"
   end
 
   on_linux do
     depends_on arch: :x86_64
-    url "https://github.com/Rahulchaube1/blyxtorch/releases/download/v0.6.0/blyxtorch-linux-x64.tar.gz"
-    sha256 "b68aef91bd88d446413621c43391e86c8ee7b35526a808ba4ad9cb1c2e0b011b"
+    url "https://github.com/Rahulchaube1/blyxtorch/releases/download/v0.7.0/blyxtorch-linux-x64.tar.gz"
+    sha256 "30817dd839043d51d58c4b349209f28de688091e19d3ed47397491f018a8d2e3"
   end
 
   def install

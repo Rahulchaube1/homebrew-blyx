@@ -1,19 +1,19 @@
 class Kinglet < Formula
   desc "Plan HTTP ranges and tensor checkpoint slices"
   homepage "https://github.com/Rahulchaube1/blyx-kinglet"
-  version "0.3.0"
+  version "0.4.0"
   license any_of: ["MIT", "Apache-2.0"]
 
   on_macos do
     depends_on arch: :arm64
-    url "https://github.com/Rahulchaube1/blyx-kinglet/releases/download/v0.3.0/kinglet-macos-arm64.tar.gz"
-    sha256 "8c4f1198818274cd6f6845e391512eab3115f206f2aecac12c239bebc06257f9"
+    url "https://github.com/Blyx-lang-space/blyx-kinglet/releases/download/v0.4.0/kinglet-macos-arm64.tar.gz"
+    sha256 "6a4fd415c5fc5b9020b7b3a30653d81e7a48dc05ac857b99d93e170266252c0e"
   end
 
   on_linux do
     depends_on arch: :x86_64
-    url "https://github.com/Rahulchaube1/blyx-kinglet/releases/download/v0.3.0/kinglet-linux-x64.tar.gz"
-    sha256 "50d32923cfb7de49fa03064fbf0613883527f3ed41cf84917d30ed9aa9b68b66"
+    url "https://github.com/Blyx-lang-space/blyx-kinglet/releases/download/v0.4.0/kinglet-linux-x64.tar.gz"
+    sha256 "dc7752aad79f37eb4719e30d3e883af007649ca41e03bf02f18eca1e8a614b90"
   end
 
   def install
