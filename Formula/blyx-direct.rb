@@ -3,7 +3,7 @@ require "fileutils"
 class BlyxDirect < Formula
   desc "Self-hosted Blyx compiler for x86-64 Linux"
   homepage "https://www.blyx-lang.space/download#direct"
-  url "https://github.com/Rahulchaube1/blyx-direct/releases/download/v0.5.0/blyxc-direct-linux-x86_64.tar.gz"
+  url "https://github.com/Blyx-lang-space/blyx-direct/releases/download/v0.5.0/blyxc-direct-linux-x86_64.tar.gz"
   version "0.5.0"
   sha256 "43a9527477e586d44239ed3d7b682a7f9fa173c0612798b5b613d8f000147f34"
   license any_of: ["MIT", "Apache-2.0"]
