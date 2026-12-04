@@ -26,7 +26,7 @@ blyxc --version
 brew test rahulchaube1/blyx/blyx
 ```
 
-The formula installs the official release binary and verifies its SHA-256 checksum. Use `blyxc run` to interpret a program. To compile a native executable with `blyxc build`, install Rust and a host linker.
+The formula checks the SHA-256 digest of the official release binary. Use `blyxc run` to execute a program on the bytecode VM. On x86-64 Linux, use `blyxc build --backend direct main.blyx -o example` to build supported integer and control-flow programs directly to ELF. The Rust backend handles the wider native subset and requires Rust and a host linker.
 
 ## Evaluate a model
 
@@ -78,7 +78,7 @@ The module exposes `@main_2x3` and `@main_1x4`. To export a single shape with th
 
 ## Install the framework and library sources
 
-The collection includes 215 frameworks and 209 libraries. Each project has a runnable example, its expected output and a vendor directory you can copy into your own program. Each framework includes an installation check and a batch example. Use the Blyx 0.2.3 numerical toolchain, Rust and a host linker to compile the examples.
+The collection includes 215 frameworks and 209 libraries. Each project has a runnable example, its expected output and a vendor directory you can copy into your own program. Each framework includes an installation check and a batch example. Use the hosted Blyx CLI, Rust and a host linker to compile the numerical examples.
 
 ```sh
 brew install rahulchaube1/blyx/blyx-packages
