@@ -1,19 +1,19 @@
 class Chaffinch < Formula
   desc "Merge count streams and sparse gradient sums"
   homepage "https://github.com/Rahulchaube1/blyx-chaffinch"
-  version "0.4.0"
+  version "0.4.1"
   license any_of: ["MIT", "Apache-2.0"]
 
   on_macos do
     depends_on arch: :arm64
-    url "https://github.com/Blyx-lang-space/blyx-chaffinch/releases/download/v0.4.0/chaffinch-macos-arm64.tar.gz"
-    sha256 "edcc0eb25f6ca7b40200614cc00e805b14f91f6ab89d4fa998c7cfa62df18c70"
+    url "https://github.com/Blyx-lang-space/blyx-chaffinch/releases/download/v0.4.1/chaffinch-macos-arm64.tar.gz"
+    sha256 "326236d608a9ebcd4840b7471b9c3b1a3d4e825b8c70b0c45d8f307cfd792a7b"
   end
 
   on_linux do
     depends_on arch: :x86_64
-    url "https://github.com/Blyx-lang-space/blyx-chaffinch/releases/download/v0.4.0/chaffinch-linux-x64.tar.gz"
-    sha256 "aa3be38cb4599bd9b5134cc54a93d999ab06418b8e917eef8e9b6fef19b088b9"
+    url "https://github.com/Blyx-lang-space/blyx-chaffinch/releases/download/v0.4.1/chaffinch-linux-x64.tar.gz"
+    sha256 "21d731dc708ddf4fa6401a971360c5a62c82e6fb8b74daf1e1e7505af4e611dd"
   end
 
   def install

@@ -1,19 +1,19 @@
 class Residualwatch < Formula
   desc "Detect sustained changes in prediction errors against a reference period"
   homepage "https://github.com/Rahulchaube1/blyx-residualwatch"
-  version "0.3.0"
+  version "0.3.1"
   license any_of: ["MIT", "Apache-2.0"]
 
   on_macos do
     depends_on arch: :arm64
-    url "https://github.com/Blyx-lang-space/blyx-residualwatch/releases/download/v0.3.0/residualwatch-macos-arm64.tar.gz"
-    sha256 "cf7f9c195bceabc55d5866150aebd249ad4f72c5fa0a857e51c336a2677731e6"
+    url "https://github.com/Blyx-lang-space/blyx-residualwatch/releases/download/v0.3.1/residualwatch-macos-arm64.tar.gz"
+    sha256 "e13719f23254c9ffe647e17d204cdbcc5ee0b78c1b5e8ff53f98285ef2945f53"
   end
 
   on_linux do
     depends_on arch: :x86_64
-    url "https://github.com/Blyx-lang-space/blyx-residualwatch/releases/download/v0.3.0/residualwatch-linux-x64.tar.gz"
-    sha256 "88e87bbab5c0558a6c6d9ef89dc5adfbdf0a5945cc97eee695866d7f1e5587ec"
+    url "https://github.com/Blyx-lang-space/blyx-residualwatch/releases/download/v0.3.1/residualwatch-linux-x64.tar.gz"
+    sha256 "cf60dcc02e7dae808ad8db28209c8d3c8d8e2b6a6cbea0f7ee73c800f4e92e4e"
   end
 
   def install
