@@ -26,7 +26,7 @@ blyxc --version
 brew test rahulchaube1/blyx/blyx
 ```
 
-The formula checks the SHA-256 digest of the official release binary. Use `blyxc run` to execute a program on the bytecode VM. On x86-64 Linux, use `blyxc build --backend direct main.blyx -o example` to build supported integer and control-flow programs directly to ELF. The Rust backend handles the wider native subset and requires Rust and a host linker.
+The formula checks the SHA-256 digest of the official release. Use `blyxc run main.blyx` to execute your program on the bytecode VM. On Linux x86-64, `blyxc build --backend selfhost main.blyx -o example` builds a native executable with the bundled compiler written in Blyx. Its source is installed under `share/blyx/compiler.blyx`. Linux also supports the hosted direct ELF backend for scalar and vector programs. The wider native backend on both platforms requires Rust and a host linker. [Blyx 0.5.0 release](https://github.com/Rahulchaube1/blyxxxx/releases/tag/v0.5.0)
 
 ## Evaluate a model
 
